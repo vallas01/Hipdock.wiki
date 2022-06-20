@@ -1,4 +1,4 @@
 # Welcome to the Hipdock wiki!
 # Database Schema
-![Marina (2)](https://user-images.githubusercontent.com/95183136/174643662-fdad6149-2565-4348-835a-3b634f7517c9.png)
+![Marina (1)](https://user-images.githubusercontent.com/95183136/174650727-6a23ea11-27a2-43e8-b930-3c8dbf206e65.png)
 
