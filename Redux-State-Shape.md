@@ -1,9 +1,9 @@
 
 
-'store = {
-    session: {
-        id,
-        username,
+: 'store = {
+:    session: {
+:        id,
+:       username,
         email,
         hashedPassword
     },
