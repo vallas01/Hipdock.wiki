@@ -1,10 +1,13 @@
 
-'store = {
-    session: {
-        id,
-        username,
-        email,
-        hashedPassword
+'store = {  
+
+    session: {  
+
+        id,  
+
+        username,  
+        email,  
+        hashedPassword  
     },
     docks: {
         dockId: {
