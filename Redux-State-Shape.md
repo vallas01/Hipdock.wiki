@@ -1,5 +1,6 @@
 
 'store = {  
+
     session: {  
         id,  
         username,  
